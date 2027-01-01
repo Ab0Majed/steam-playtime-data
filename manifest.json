@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": 2027010115,
-  "updated_at": "2027-01-01T15:58:54Z",
+  "version": 2027010116,
+  "updated_at": "2027-01-01T16:13:18Z",
   "total_games": 60147,
-  "total_mapped": 34196,
+  "total_mapped": 34197,
   "minimum_plugin": "3.0.1",
-  "url": "https://raw.githubusercontent.com/Ab0Majed/steam-playtime-data/25eaca41de5262250159ed0aae6ed42ce77f4cf1/playtimes.tsv",
-  "size": 5669584,
-  "sum_a": 40496,
-  "sum_b": 50750,
-  "sha256": "51c59c80d5dbe7a1ad6a3ede8f4820299b6201498fa1bb90a0ed6ee135648575",
+  "url": "https://raw.githubusercontent.com/Ab0Majed/steam-playtime-data/f2a6a39e37d61e811f00f2af96411db858ea4851/playtimes.tsv",
+  "size": 5669586,
+  "sum_a": 40458,
+  "sum_b": 59716,
+  "sha256": "d8469bf5d92a126fb2a3c695683e46983f24c06c7a40b81359766ac783152689",
   "attribution": "Completion time data provided by HowLongToBeat.com"
 }
