@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": 2027010106,
+  "updated_at": "2027-01-01T06:47:22Z",
+  "total_games": 60129,
+  "total_mapped": 34193,
+  "minimum_plugin": "3.0.1",
+  "url": "https://raw.githubusercontent.com/Ab0Majed/steam-playtime-data/cfd55b2ad7146093eed7cb8d87fae2b3e919843b/playtimes.tsv",
+  "size": 5668315,
+  "sum_a": 7403,
+  "sum_b": 62586,
+  "sha256": "0bd496a906a86b83e9aad03f3e77cdf5aa1774ab0ed3f06aad325193bd908e54",
+  "attribution": "Completion time data provided by HowLongToBeat.com"
+}
